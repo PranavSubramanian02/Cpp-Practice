@@ -1,0 +1,30 @@
+{
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.compilerPath": "/usr/bin/g++",
+  "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+  "C_Cpp.errorSquiggles": "enabled",
+  "C_Cpp.formatting": "clangFormat",
+  "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: LLVM, IndentWidth: 4 }",
+  "python.terminal.activateEnvironment": false,
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "*.tpp": "cpp"
+  },
+  "ROS2.distro": "jazzy",
+  "python.autoComplete.extraPaths": [
+    "/opt/ros/jazzy/opt/gz_sim_vendor/lib/python",
+    "/opt/ros/jazzy/opt/sdformat_vendor/lib/python",
+    "/opt/ros/jazzy/opt/gz_transport_vendor/lib/python",
+    "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
+    "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
+    "/opt/ros/jazzy/lib/python3.12/site-packages"
+  ],
+  "python.analysis.extraPaths": [
+    "/opt/ros/jazzy/opt/gz_sim_vendor/lib/python",
+    "/opt/ros/jazzy/opt/sdformat_vendor/lib/python",
+    "/opt/ros/jazzy/opt/gz_transport_vendor/lib/python",
+    "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
+    "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
+    "/opt/ros/jazzy/lib/python3.12/site-packages"
+  ]
+}
